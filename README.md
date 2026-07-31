@@ -52,7 +52,7 @@ requirements.txt
 
 ## 📅 Development Roadmap
 
-- [✅] Import dataset
+- [ ] Import dataset
 - [ ] Data cleaning
 - [ ] SQL analysis
 - [ ] Python EDA
